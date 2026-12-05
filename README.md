@@ -344,3 +344,12 @@ This executes 6 test cases directly against `./engine`:
 - **`Makefile` `clean` on Windows**: `make clean` runs `rm -f engine`, which does not remove `engine.exe` on Windows.
 - **Internal Fragmentation Definition**: In `simulate_contiguous()` (`engine/engine.c`), `internal_fragmentation` is accumulated as the sum of `leftover` from every allocation, even though that `leftover` is also inserted back into `segments[]` as a free hole for subsequent processes.
 - **Flask `debug=True` & Host Binding**: `server/app.py` binds to `0.0.0.0:5000` with `debug=True`. Change this before deploying outside a local machine.
+
+---
+
+## Output & Screenshots
+
+### Alloc Dynamics — Best Fit Memory Map & Fragmentation
+Interactive Best Fit contiguous memory allocation run showing Memory Map bar, Allocation Details table, and Internal/External Fragmentation metrics.
+
+![Alloc Dynamics — Best Fit Memory Map & Fragmentation](screenshots/output.png)
